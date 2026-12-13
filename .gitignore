@@ -30,3 +30,5 @@ new/
 *.njsproj
 *.sln
 *.sw?
+
+.vercel
