@@ -39,7 +39,6 @@ export function Contact() {
   const emailJsTemplateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID as string | undefined;
   const emailJsPublicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY as string | undefined;
   const hasEmailJs = Boolean(emailJsServiceId && emailJsTemplateId && emailJsPublicKey);
-  const web3FormsKey = import.meta.env.VITE_WEB3FORMS_KEY as string | undefined;
   const endpoint = import.meta.env.VITE_CONTACT_ENDPOINT as string | undefined;
   const mailtoHref = `mailto:${PORTFOLIO_DATA.identity.contactEmail}?subject=${encodeURIComponent(
     subject || "Data Analytics Inquiry"
@@ -108,7 +107,7 @@ export function Contact() {
       return;
     }
 
-    if (!hasEmailJs && !web3FormsKey && !endpoint) {
+    if (!hasEmailJs && !endpoint) {
       setStatus({
         kind: "error",
         unconfigured: true,
@@ -125,9 +124,7 @@ export function Contact() {
       const timeoutId = setTimeout(() => controller.abort(), 8000);
       const targetUrl = hasEmailJs
         ? "https://api.emailjs.com/api/v1.0/email/send"
-        : web3FormsKey
-          ? "https://api.web3forms.com/submit"
-          : (endpoint as string);
+        : (endpoint as string);
 
       const payload = hasEmailJs
         ? {
@@ -146,20 +143,12 @@ export function Contact() {
               to_email: PORTFOLIO_DATA.identity.contactEmail,
             },
           }
-        : web3FormsKey
-          ? {
-              access_key: web3FormsKey,
-              name: fullName.trim(),
-              email: email.trim(),
-              subject: subject.trim(),
-              message: message.trim(),
-            }
-          : {
-              name: fullName.trim(),
-              email: email.trim(),
-              subject: subject.trim(),
-              message: message.trim(),
-            };
+        : {
+            name: fullName.trim(),
+            email: email.trim(),
+            subject: subject.trim(),
+            message: message.trim(),
+          };
 
       const res = await fetch(targetUrl, {
         method: "POST",
