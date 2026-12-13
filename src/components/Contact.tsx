@@ -41,6 +41,11 @@ export function Contact() {
   const hasEmailJs = Boolean(emailJsServiceId && emailJsTemplateId && emailJsPublicKey);
   const web3FormsKey = import.meta.env.VITE_WEB3FORMS_KEY as string | undefined;
   const endpoint = import.meta.env.VITE_CONTACT_ENDPOINT as string | undefined;
+  const mailtoHref = `mailto:${PORTFOLIO_DATA.identity.contactEmail}?subject=${encodeURIComponent(
+    subject || "Data Analytics Inquiry"
+  )}&body=${encodeURIComponent(
+    fullName || message ? `From: ${fullName} (${email})\n\n${message}` : ""
+  )}`;
 
   const copyValue = async (text: string, field: "email" | "phone") => {
     let ok = false;
@@ -107,8 +112,9 @@ export function Contact() {
       setStatus({
         kind: "error",
         unconfigured: true,
-        message: `EmailJS is not configured yet (set VITE_EMAILJS_SERVICE_ID, VITE_EMAILJS_TEMPLATE_ID, and VITE_EMAILJS_PUBLIC_KEY in .env.local). Click below to send this exact message via your email app to ${PORTFOLIO_DATA.identity.contactEmail}.`,
+        message: `Opening your email app with the message ready to send to ${PORTFOLIO_DATA.identity.contactEmail}. If it does not open, use the link below.`,
       });
+      window.location.assign(mailtoHref);
       return;
     }
 
@@ -188,12 +194,6 @@ export function Contact() {
       });
     }
   };
-
-  const mailtoHref = `mailto:${PORTFOLIO_DATA.identity.contactEmail}?subject=${encodeURIComponent(
-    subject || "Data Analytics Inquiry"
-  )}&body=${encodeURIComponent(
-    fullName || message ? `From: ${fullName} (${email})\n\n${message}` : ""
-  )}`;
 
   const linkedIn = PORTFOLIO_DATA.profiles.items.find((p) => p.name === "LinkedIn");
   const github = PORTFOLIO_DATA.profiles.items.find((p) => p.name === "GitHub");
