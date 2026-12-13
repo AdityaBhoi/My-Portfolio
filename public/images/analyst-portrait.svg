@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 840" fill="none">
+  <defs>
+    <radialGradient id="pCyan" cx="30%" cy="25%" r="55%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080B16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pPurple" cx="75%" cy="78%" r="55%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#080B16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="silGrad" x1="360" y1="180" x2="360" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D2B4D"/>
+      <stop offset="100%" stop-color="#0C1222"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#7C5CFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="840" fill="#0A1020"/>
+  <rect width="720" height="840" fill="url(#pCyan)"/>
+  <rect width="720" height="840" fill="url(#pPurple)"/>
+  <g stroke="rgba(255,255,255,0.04)" stroke-width="1">
+    <path d="M0 140H720M0 280H720M0 420H720M0 560H720M0 700H720"/>
+    <path d="M120 0V840M240 0V840M360 0V840M480 0V840M600 0V840"/>
+  </g>
+  <circle cx="360" cy="370" r="240" stroke="url(#ringGrad)" stroke-opacity="0.28" stroke-dasharray="8 8" stroke-width="2"/>
+  <circle cx="360" cy="370" r="185" stroke="#00D4FF" stroke-opacity="0.18" stroke-width="1.5"/>
+  <!-- Editorial Silhouette Placeholder -->
+  <circle cx="360" cy="310" r="96" fill="url(#silGrad)" stroke="url(#ringGrad)" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M165 760C165 570 250 475 360 475C470 475 555 570 555 760" fill="url(#silGrad)" stroke="url(#ringGrad)" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Floating Telemetry Bars -->
+  <rect x="76" y="130" width="170" height="72" rx="14" fill="#101729" fill-opacity="0.9" stroke="rgba(0,212,255,0.35)"/>
+  <rect x="96" y="156" width="22" height="26" rx="4" fill="#00D4FF" fill-opacity="0.75"/>
+  <rect x="128" y="148" width="22" height="34" rx="4" fill="#7C5CFC" fill-opacity="0.85"/>
+  <rect x="160" y="164" width="22" height="18" rx="4" fill="#00D4FF" fill-opacity="0.5"/>
+  <rect x="192" y="144" width="22" height="38" rx="4" fill="#00D4FF"/>
+  <rect x="478" y="540" width="174" height="64" rx="14" fill="#101729" fill-opacity="0.92" stroke="rgba(124,92,252,0.4)"/>
+  <circle cx="512" cy="572" r="14" stroke="#7C5CFC" stroke-width="4" stroke-dasharray="62 28"/>
+  <rect x="540" y="560" width="84" height="8" rx="4" fill="rgba(255,255,255,0.3)"/>
+  <rect x="540" y="576" width="56" height="8" rx="4" fill="#00D4FF" fill-opacity="0.7"/>
+</svg>

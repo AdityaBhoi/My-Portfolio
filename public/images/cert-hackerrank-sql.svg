@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 320" width="600" height="320">
+  <defs>
+    <linearGradient id="hrBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D1022"/>
+      <stop offset="100%" stop-color="#191336"/>
+    </linearGradient>
+    <linearGradient id="hrAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#00D4FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="320" rx="18" fill="url(#hrBg)"/>
+  <rect x="16" y="16" width="568" height="288" rx="14" fill="none" stroke="rgba(139,92,246,0.34)" stroke-width="1.5"/>
+  <rect x="36" y="38" width="132" height="28" rx="14" fill="rgba(139,92,246,0.16)" stroke="rgba(139,92,246,0.5)"/>
+  <text x="102" y="57" text-anchor="middle" font-family="ui-monospace,monospace" font-size="12" font-weight="700" fill="#C4B5FD" letter-spacing="1.8">HACKERRANK</text>
+  <text x="560" y="56" text-anchor="end" font-family="ui-monospace,monospace" font-size="12" fill="#94A3B8">MAY 2026</text>
+  <text x="36" y="116" font-family="system-ui,sans-serif" font-size="25" font-weight="700" fill="#F8FAFC">SQL (Intermediate)</text>
+  <text x="36" y="148" font-family="ui-monospace,monospace" font-size="13" fill="#CBD5E1">Complex Joins • Subqueries • Window Functions</text>
+  <rect x="36" y="182" width="528" height="1" fill="rgba(255,255,255,0.1)"/>
+  <g transform="translate(36, 206)">
+    <rect width="120" height="62" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="14" y="24" font-family="ui-monospace,monospace" font-size="10" fill="#94A3B8">RECIPIENT</text>
+    <text x="14" y="45" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#F8FAFC">Aditya Bhoi</text>
+  </g>
+  <g transform="translate(172, 206)">
+    <rect width="182" height="62" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)"/>
+    <text x="14" y="24" font-family="ui-monospace,monospace" font-size="10" fill="#94A3B8">ASSESSMENT</text>
+    <text x="14" y="45" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#C4B5FD">Skill Verification</text>
+  </g>
+  <g transform="translate(494, 204)">
+    <circle cx="34" cy="34" r="30" fill="rgba(139,92,246,0.14)" stroke="url(#hrAccent)" stroke-width="2"/>
+    <path d="M22 34 L30 42 L46 25" fill="none" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

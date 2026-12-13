@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" fill="none">
+  <defs>
+    <radialGradient id="cGlow" cx="72%" cy="28%" r="58%">
+      <stop offset="0%" stop-color="#7C5CFC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080B16" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="cGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#7C5CFC"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#080B16"/>
+  <rect width="1200" height="750" fill="url(#cGlow)"/>
+  <rect x="70" y="70" width="1060" height="610" rx="24" fill="#101729" stroke="rgba(255,255,255,0.09)"/>
+  <!-- Cohort Heatmap Grid -->
+  <rect x="115" y="120" width="540" height="510" rx="18" fill="#0B1120" stroke="rgba(255,255,255,0.07)"/>
+  <g>
+    <rect x="155" y="175" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.9"/>
+    <rect x="233" y="175" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.7"/>
+    <rect x="311" y="175" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.45"/>
+    <rect x="389" y="175" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.5"/>
+    <rect x="467" y="175" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.35"/>
+    <rect x="545" y="175" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.22"/>
+    <rect x="155" y="242" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.85"/>
+    <rect x="233" y="242" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.55"/>
+    <rect x="311" y="242" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.6"/>
+    <rect x="389" y="242" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.4"/>
+    <rect x="467" y="242" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.25"/>
+    <rect x="155" y="309" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.8"/>
+    <rect x="233" y="309" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.65"/>
+    <rect x="311" y="309" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.48"/>
+    <rect x="389" y="309" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.32"/>
+    <rect x="155" y="376" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.72"/>
+    <rect x="233" y="376" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.52"/>
+    <rect x="311" y="376" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.34"/>
+    <rect x="155" y="443" width="66" height="52" rx="8" fill="#00D4FF" fill-opacity="0.68"/>
+    <rect x="233" y="443" width="66" height="52" rx="8" fill="#7C5CFC" fill-opacity="0.42"/>
+  </g>
+  <!-- Right Scatter / Feature Correlation -->
+  <rect x="685" y="120" width="400" height="510" rx="18" fill="#0B1120" stroke="rgba(255,255,255,0.07)"/>
+  <circle cx="885" cy="310" r="105" stroke="rgba(255,255,255,0.08)" stroke-width="24"/>
+  <circle cx="885" cy="310" r="105" stroke="url(#cGrad)" stroke-width="24" stroke-linecap="round" stroke-dasharray="430 660" transform="rotate(-90 885 310)"/>
+  <rect x="740" y="485" width="290" height="16" rx="8" fill="rgba(255,255,255,0.07)"/>
+  <rect x="740" y="485" width="210" height="16" rx="8" fill="#00D4FF"/>
+  <rect x="740" y="525" width="290" height="16" rx="8" fill="rgba(255,255,255,0.07)"/>
+  <rect x="740" y="525" width="165" height="16" rx="8" fill="#7C5CFC"/>
+</svg>

@@ -1,0 +1,53 @@
+ADITYA BHOI — DATA ANALYST
+Vadodara, Gujarat, India | +91-9358114460 | adibhoi0316@gmail.com
+LinkedIn: https://www.linkedin.com/in/adityabhoi
+GitHub: https://github.com/AdityaBhoi
+
+PROFESSIONAL SUMMARY
+Final-year B.Tech student in Computer Science Engineering (Artificial Intelligence),
+proficient in Python, SQL, Power BI and Excel, with hands-on experience analyzing sales
+and customer datasets, including 21,000+ order records. Skilled in developing interactive
+dashboards using DAX and Power Query, and in using SQL window functions to track KPIs
+and identify revenue trends.
+
+TECHNICAL SKILLS
+- Programming: Python, SQL (Joins, Window Functions), Java
+- Libraries: Pandas, NumPy, Matplotlib, Seaborn
+- Visualization: Power BI (DAX, Power Query, Dashboards), Excel (Pivot Tables, XLOOKUP)
+- Databases: MySQL
+- Tools: Git, GitHub, VS Code, Jupyter Notebook, Google Colab, MySQL Workbench
+- Concepts: Data Cleaning, EDA, KPI Design, Data Visualization, Statistics
+
+PROJECTS
+1. Pizza Sales Analysis | SQL, MySQL
+   - Analyzed 21,350 orders ($817,860 revenue) across a 4-table relational schema by writing
+     13 SQL queries using joins, RANK() OVER and SUM() OVER.
+   - Identified peak ordering hour (1 PM) and most preferred pizza size (L) to support
+     operational planning.
+   - Evaluated category-wise revenue distribution to support menu and inventory optimization.
+
+2. Customer Behavior Analytics | Python, SQL, Power BI
+   - Cleaned and analyzed 3,900+ purchase records ($233K revenue) using Python and SQL to
+     build an analysis-ready dataset.
+   - Designed a Power BI dashboard with KPI cards (Avg Purchase $59.76, Avg Rating 3.75),
+     customer segmentation and dynamic slicers, using DAX measures for Total Revenue,
+     Distinct Customers and Average Rating.
+   - Identified Clothing as the top revenue category and young adults as the highest-spending segment.
+
+3. E-Commerce Sales Dashboard | Power BI, SQL
+   - Built an interactive Power BI dashboard tracking sales, monthly profit trends and
+     customer behavior using KPI cards and category-level visuals.
+   - Implemented slicers and drill-down analysis by product, region and customer segment.
+   - Pinpointed high-performing products and low-profit regions to guide inventory and sales planning.
+
+JOB SIMULATIONS
+- Deloitte Data Analytics Job Simulation (Forage Virtual Program, Jun 2026)
+- Tata GenAI-Powered Data Analytics Job Simulation (Forage Virtual Program, Jul 2026)
+
+EDUCATION
+- Parul University, Vadodara — B.Tech in Computer Science and Engineering (AI) (2023 – 2027)
+
+CERTIFICATIONS
+- Data Analysis with Python — IBM (Cognitive Class) (Apr 2026)
+- SQL (Intermediate) — HackerRank (May 2026)
+- Python — Kaggle (Apr 2026)
